@@ -2,13 +2,12 @@
 
 Email Me 👉 ✉️ **anup37@icloud.com** For Collaboration/Project 
 
-- 🔭 **I’m currently working on:** 
+- 🔭 **I’m currently working on:** Frontend 
 - 🌱 **I’m currently learning:** Data Science Framework
-- 👯 **I’m looking to collaborate on:**
-- 🤔 **I’m looking for help with:**
+- 👯 **I’m looking to collaborate on:** Data Science Project
+- 🤔 **I’m looking for help with:** 
 - 💬 **Ask me about:** 
 - 📫 **How to reach me:** anup37@icloud.com
-- 😄 **Pronouns:** 
 - ⚡ **Fun fact:** 
 <!-- Snake Game Repo View -->
 
@@ -34,6 +33,7 @@ Email Me 👉 ✉️ **anup37@icloud.com** For Collaboration/Project
 ![](https://github-contributor-stats.vercel.app/api?username=AnupCh37&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
+
 [![](https://visitcount.itsvg.in/api?id=AnupCh37&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
