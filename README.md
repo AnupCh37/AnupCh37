@@ -46,8 +46,6 @@ I'm a developer who enjoys turning complex problems into simple, reliable soluti
 
 <div align="center">
 
-[![Pinned Repository](https://github-readme-stats.vercel.app/api/pin/?username=AnupCh37&repo=AnupCh37&theme=github_dark&hide_border=true)](https://github.com/AnupCh37/AnupCh37)
-
 </div>
 
 > Add your best repositories to this section as pinned cards to highlight the work you are most proud of.
