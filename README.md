@@ -48,8 +48,7 @@ I'm a developer who enjoys turning complex problems into simple, reliable soluti
 
 </div>
 
-> Add your best repositories to this section as pinned cards to highlight the work you are most proud of.
-
+> Will update Soon.........
 ## 📊 GitHub Activity
 
 <div align="center">
